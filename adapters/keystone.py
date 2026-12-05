@@ -6,7 +6,10 @@ from adapters.base import ContentSurface, TargetFacts
 from adapters.layout import project_root
 from adapters.source_py import dict_keys, top_level_functions, tuple_strings
 
-PROJECT_ROOT = project_root("keystone")
+from pathlib import Path as _Path
+
+_VENDORED = _Path(__file__).resolve().parent.parent / "vendor"
+PROJECT_ROOT = _VENDORED if (_VENDORED / "keystone" / "asset_io.py").is_file() else project_root("keystone")
 ASSET_IO = PROJECT_ROOT / "keystone" / "asset_io.py"
 PRIMITIVES = PROJECT_ROOT / "keystone" / "primitives.py"
 MATERIAL_GRAPH = PROJECT_ROOT / "keystone" / "material_graph.py"

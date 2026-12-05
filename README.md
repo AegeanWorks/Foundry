@@ -208,3 +208,8 @@ Foundry only reads these two projects; neither is ever written.
 <!-- aegean:license:start -->
 Free for personal use under the Aegean License 1.1 (AL-1.1); see [LICENSE](LICENSE). Any commercial use needs the Aegean Commercial License 1.0 (ACL-1.0); see [COMMERCIAL.md](COMMERCIAL.md).
 <!-- aegean:license:end -->
+
+## Vendored Keystone engine
+
+This archived copy bundles the former Python Keystone engine under `vendor/keystone/` (frozen snapshot from before the Rust rewrite, commit `b2823fc^`) so it stays runnable without a Keystone checkout: `python play.py --simulate --frames 120` uses the vendored engine automatically. Headless simulation needs numpy; rendered runs need the pinned PyOpenGL/glfw stack in `vendor/requirements.txt`.
+

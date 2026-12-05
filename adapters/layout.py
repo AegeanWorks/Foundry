@@ -6,7 +6,16 @@ from pathlib import Path
 
 FOUNDRY_ROOT = Path(__file__).resolve().parent.parent
 # foundry lives at <portfolio>/projects/foundry; consumers sit beside it.
-PORTFOLIO_ROOT = FOUNDRY_ROOT.parent.parent
+def _portfolio_root() -> Path:
+    # Works from both projects/foundry and projects/archive/foundry: the
+    # workspace root is the parent of the "projects" directory.
+    for ancestor in FOUNDRY_ROOT.parents:
+        if ancestor.name == "projects":
+            return ancestor.parent
+    return FOUNDRY_ROOT.parent.parent
+
+
+PORTFOLIO_ROOT = _portfolio_root()
 
 
 def project_root(*parts: str) -> Path:
