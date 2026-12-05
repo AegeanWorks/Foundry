@@ -1,11 +1,5 @@
-# foundry (archived)
+# Foundry
 
-> **This repository is archived.** Foundry is no longer a standalone project. Its
-> tooling was merged into **[AegeanWorks/Keystone](https://github.com/AegeanWorks/Keystone)**
-> at `projects/keystone/foundry/`, where it shares Keystone's repository, test command
-> and gates. This archive keeps the history readable; the GitHub repository is
-> read-only, so do not open new pull requests here. The merged tooling under Keystone
-> is the source of truth.
 
 <!-- aegean:media:start -->
 <p align="center"><img src="assets/social-preview.svg" alt="Foundry social preview" width="100%"></p>
@@ -18,6 +12,8 @@ real registry, and generic asset packs copied from Shooter that a consumer can
 install as files plus a digest-verified manifest. Keystone is a consumer here,
 never an import source: its own assets stay owned by the engine. Generation
 and validation are stdlib-only; the runtime proof loads Keystone when present.
+> **Archived**: Merged into AegeanWorks/Keystone at projects/keystone/foundry; this archive keeps the history only (archived 2026-12-05). This project is read-only; its GitHub repository is archived.
+
 
 ## Cold-Start Quick Reference
 

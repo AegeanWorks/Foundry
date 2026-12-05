@@ -44,5 +44,11 @@
   "ui_checked_at": "2026-11-19",
   "ui_source": "detected",
   "topics_source": "manual",
-  "topics_reviewed_at": "2026-11-08"
+  "topics_reviewed_at": "2026-11-08",
+  "archived": true,
+  "archived_at": "2026-12-05",
+  "archive_reason": "Merged into AegeanWorks/Keystone at projects/keystone/foundry; this archive keeps the history only",
+  "archive_repo": "AegeanWorks/Foundry",
+  "archive_description": "[ARCHIVED] A Keystone extension for faster game creation. It emits canonical target manifests, deterministic Keystone asset packs that Keystone loads through its real registry, and generic asset packs copied from Shooter that a consumer can install as files plus a digest-verified manifest.",
+  "archive_origin": "projects/Foundry"
 }
