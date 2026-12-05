@@ -1,6 +1,5 @@
 # Foundry
 
-
 <!-- aegean:media:start -->
 <p align="center"><img src="assets/social-preview.svg" alt="Foundry social preview" width="100%"></p>
 <p align="center"><a href="LICENSE"><img src="https://img.shields.io/badge/license-AL--1.1-1c7ed6" alt="License"></a> <a href="https://github.com/AegeanWorks/AIKit"><img src="https://img.shields.io/badge/AIKit-integrated-6f42c1" alt="AIKit Integrated"></a></p>
@@ -12,8 +11,8 @@ real registry, and generic asset packs copied from Shooter that a consumer can
 install as files plus a digest-verified manifest. Keystone is a consumer here,
 never an import source: its own assets stay owned by the engine. Generation
 and validation are stdlib-only; the runtime proof loads Keystone when present.
-> **Archived**: Merged into AegeanWorks/Keystone at projects/keystone/foundry; this archive keeps the history only (archived 2026-12-05). This project is read-only; its GitHub repository is archived.
 
+> **Archived**: Merged into AegeanWorks/Keystone at projects/keystone/foundry; this archive keeps the history only (archived 2026-12-05). This project is read-only; its GitHub repository is archived.
 
 ## Cold-Start Quick Reference
 
