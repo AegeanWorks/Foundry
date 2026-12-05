@@ -3,23 +3,24 @@
   "name": "foundry",
   "test_command": "python -m unittest discover tests",
   "topics": [
-    "aikit",
     "aegean-license",
     "aegeanworks",
+    "aikit",
     "aikit-integrated",
+    "archived",
     "asset-pipeline",
     "cli",
     "commercial-license",
     "content-pipeline",
     "deterministic",
+    "game-content",
+    "game-tools",
     "gamedev",
     "keystone",
     "python",
     "quality-assurance",
     "source-available",
-    "testing",
-    "game-content",
-    "game-tools"
+    "testing"
   ],
   "gates": {
     "test": "python -m unittest discover tests",
